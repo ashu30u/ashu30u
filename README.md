@@ -1,51 +1,59 @@
-<h1 align="center">Hi 👋, I'm Amit Kumar Sahu</h1>
-<h3 align="center">A passionate Full-Stack Web Developer from India</h3>
- 
-<img align="right" alt="coding" width="340" src="https://raw.githubusercontent.com/ashu30u/ashu30u/main/coding.gif" />
- 
-<p align="left"><img src="https://komarev.com/ghpvc/?username=ashu30u&label=Profile%20views&color=0e75b6&style=flat" alt="ashu30u" /></p>
- 
- 
-- 🔭 I’m currently working on [Ghidora Transport](https://ghidoratransport.onrender.com/), an online transport booking platform built with Django
-- 🌱 I’m currently learning **Advanced Django, REST APIs, AI Integration**
-- 👯 I’m looking to collaborate on **Full-Stack Web Applications & AI Projects**
-- 🤝 I’m looking for help with **AI Integration and Scalable Web Applications**
-- 👨‍💻 All of my projects are available on my [Portfolio](https://portfolio-website-delta-one-38.vercel.app/)
-- 💬 Ask me about **Python, Django, Flask, SQL, JavaScript**
-- 📫 How to reach me: [dmtamit789@gmail.com](mailto:dmtamit789@gmail.com)
-- 📄 Know about my experience: [Resume](https://drive.google.com/file/d/1ITBfFqIbpYBBK_-XM6K5HmyJV7qn9dQJ/view?usp=sharing)
-- ⚡ Fun fact: **I love turning ideas into real-world applications.**
- 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/sahuamit300" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/amit-kumar-sahu-980a4236b" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://www.facebook.com/profile.php?id=6158035353568976" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" /></a>
-<a href="https://instagram.com/amitsahu_018" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
-<a href="https://www.youtube.com/@ghidoratransport" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" /></a>
+<p align="center"><img src="https://raw.githubusercontent.com/ashu30u/ashu30u/main/banner.gif" alt="Amit Kumar Sahu" width="100%" /></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/ashu30u/ashu30u/main/typing.svg" alt="Full-Stack Web Developer" width="100%" /></p>
+
+<p align="center"><a href="#about-me"><b>About</b></a> &nbsp;•&nbsp; <a href="#featured-project"><b>Project</b></a> &nbsp;•&nbsp; <a href="#tech-stack"><b>Skills</b></a> &nbsp;•&nbsp; <a href="#github-stats"><b>Stats</b></a> &nbsp;•&nbsp; <a href="#connect-with-me"><b>Contact</b></a></p>
+
+<p align="center">
+<a href="https://portfolio-website-delta-one-38.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ff2d55?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://drive.google.com/file/d/1ITBfFqIbpYBBK_-XM6K5HmyJV7qn9dQJ/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-7a1030?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+<img src="https://komarev.com/ghpvc/?username=ashu30u&label=Profile%20views&color=ff2d55&style=for-the-badge" alt="Profile views" />
 </p>
- 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-<img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/>
-<img src="https://skillicons.dev/icons?i=flask" alt="flask" width="40" height="40"/>
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
+
+<p align="center"><img src="https://raw.githubusercontent.com/ashu30u/ashu30u/main/divider.svg" alt="divider" width="100%" /></p>
+
+## About me
+
+| | |
+|---|---|
+| 🔭 Working on | **Ghidora Transport** |
+| 🌱 Learning | Advanced Django, REST APIs, AI Integration |
+| 👯 Collaborate on | Full-Stack Web Applications and AI Projects |
+| 🤝 Need help with | AI Integration and Scalable Web Applications |
+| 💬 Ask me about | Python, Django, Flask, SQL, JavaScript |
+| ⚡ Fun fact | I love turning ideas into real-world applications |
+
+<p align="center"><img src="https://raw.githubusercontent.com/ashu30u/ashu30u/main/divider.svg" alt="divider" width="100%" /></p>
+
+## Featured project
+
+**[Ghidora Transport](https://ghidoratransport.onrender.com/)** is an online transport booking platform built with Django.
+
+<p align="center"><img src="https://raw.githubusercontent.com/ashu30u/ashu30u/main/divider.svg" alt="divider" width="100%" /></p>
+
+## Tech stack
+
+<p align="center"><img src="https://skillicons.dev/icons?i=python,django,flask,js,react,nodejs,c,cpp,css,bootstrap,mysql,git,linux&perline=7" alt="Tech stack" /></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/ashu30u/ashu30u/main/divider.svg" alt="divider" width="100%" /></p>
+
+## GitHub stats
+
+<p align="center">
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=ashu30u&show_icons=true&title_color=ff4d6d&icon_color=ff4d6d&text_color=e8d8dc&bg_color=14040a&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=ashu30u&layout=compact&title_color=ff4d6d&icon_color=ff4d6d&text_color=e8d8dc&bg_color=14040a&hide_border=true" alt="Top languages" />
 </p>
- 
-<p>
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=ashu30u&layout=compact" alt="Most used languages" />
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=ashu30u&show_icons=true" alt="GitHub stats" />
+<p align="center"><img src="https://streak-stats.demolab.com?user=ashu30u&background=14040a&ring=ff4d6d&fire=ff4d6d&currStreakLabel=ff4d6d&sideLabels=e8d8dc&sideNums=ffffff&currStreakNum=ffffff&dates=b89aa2&hide_border=true" alt="GitHub streak" /></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/ashu30u/ashu30u/main/divider.svg" alt="divider" width="100%" /></p>
+
+## Connect with me
+
+<p align="center">
+<a href="https://linkedin.com/in/amit-kumar-sahu-980a4236b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:dmtamit789@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://instagram.com/amitsahu_018"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.youtube.com/@ghidoratransport"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://twitter.com/sahuamit300"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.facebook.com/profile.php?id=6158035353568976"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
- 
-<p><img src="https://streak-stats.demolab.com?user=ashu30u" alt="GitHub streak" /></p>
- 
